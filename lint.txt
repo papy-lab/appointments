@@ -1,0 +1,95 @@
+﻿
+> appointmentg@0.0.1 lint
+> eslint "{src,apps,libs,test}/**/*.ts" --fix
+
+
+D:\solvit_cohort_2\appointmentg\src\appointments\appointments.controller.ts
+  24:33  error    Unsafe member access .user on an `any` value                                          @typescript-eslint/no-unsafe-member-access
+  36:32  error    Unsafe member access .user on an `any` value                                          @typescript-eslint/no-unsafe-member-access
+  46:32  error    Unsafe member access .user on an `any` value                                          @typescript-eslint/no-unsafe-member-access
+  46:42  warning  Unsafe argument of type `any` assigned to a parameter of type `Partial<Appointment>`  @typescript-eslint/no-unsafe-argument
+  52:32  error    Unsafe member access .user on an `any` value                                          @typescript-eslint/no-unsafe-member-access
+
+D:\solvit_cohort_2\appointmentg\src\appointments\appointments.service.ts
+   8:23  error    'AppointmentStatus' is defined but never used                                                         @typescript-eslint/no-unused-vars
+  18:32  warning  Unsafe argument of type `any` assigned to a parameter of type `DeepPartial<Appointment>[]`            @typescript-eslint/no-unsafe-argument
+  19:7   error    Unsafe assignment of an `any` value                                                                   @typescript-eslint/no-unsafe-assignment
+  19:15  error    Unsafe assignment of an `any` value                                                                   @typescript-eslint/no-unsafe-assignment
+  19:24  error    Unsafe member access .userId on an `any` value                                                        @typescript-eslint/no-unsafe-member-access
+  20:7   error    Unsafe assignment of an `any` value                                                                   @typescript-eslint/no-unsafe-assignment
+  28:14  error    Unsafe member access .role on an `any` value                                                          @typescript-eslint/no-unsafe-member-access
+  29:46  error    Unsafe assignment of an `any` value                                                                   @typescript-eslint/no-unsafe-assignment
+  29:55  error    Unsafe member access .userId on an `any` value                                                        @typescript-eslint/no-unsafe-member-access
+  40:14  error    Unsafe member access .role on an `any` value                                                          @typescript-eslint/no-unsafe-member-access
+  40:53  error    Unsafe member access .userId on an `any` value                                                        @typescript-eslint/no-unsafe-member-access
+  42:32  warning  Unsafe argument of type `any` assigned to a parameter of type `_QueryDeepPartialEntity<Appointment>`  @typescript-eslint/no-unsafe-argument
+  48:14  error    Unsafe member access .role on an `any` value                                                          @typescript-eslint/no-unsafe-member-access
+  48:53  error    Unsafe member access .userId on an `any` value                                                        @typescript-eslint/no-unsafe-member-access
+
+D:\solvit_cohort_2\appointmentg\src\appointments\dto\create-appointment.dto.ts
+  4:3  error  'IsNotEmpty' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\solvit_cohort_2\appointmentg\src\auth\auth.controller.ts
+  1:34  error  'UseGuards' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\solvit_cohort_2\appointmentg\src\auth\auth.service.ts
+  16:11  error    Unsafe assignment of an error typed value                                      @typescript-eslint/no-unsafe-assignment
+  16:25  error    Unsafe call of a type that could not be resolved                               @typescript-eslint/no-unsafe-call
+  16:32  error    Unsafe member access .compare on a type that cannot be resolved                @typescript-eslint/no-unsafe-member-access
+  18:15  error    'password' is assigned a value but never used                                  @typescript-eslint/no-unused-vars
+  24:3   error    Async method 'login' has no 'await' expression                                 @typescript-eslint/require-await
+  25:23  error    Unsafe assignment of an `any` value                                            @typescript-eslint/no-unsafe-assignment
+  25:35  error    Unsafe member access .email on an `any` value                                  @typescript-eslint/no-unsafe-member-access
+  25:42  error    Unsafe assignment of an `any` value                                            @typescript-eslint/no-unsafe-assignment
+  25:52  error    Unsafe member access .id on an `any` value                                     @typescript-eslint/no-unsafe-member-access
+  25:56  error    Unsafe assignment of an `any` value                                            @typescript-eslint/no-unsafe-assignment
+  25:67  error    Unsafe member access .role on an `any` value                                   @typescript-eslint/no-unsafe-member-access
+  32:58  warning  Unsafe argument of type `any` assigned to a parameter of type `string`         @typescript-eslint/no-unsafe-argument
+  32:72  error    Unsafe member access .email on an `any` value                                  @typescript-eslint/no-unsafe-member-access
+  35:11  error    Unsafe assignment of an error typed value                                      @typescript-eslint/no-unsafe-assignment
+  35:24  error    Unsafe call of a type that could not be resolved                               @typescript-eslint/no-unsafe-call
+  35:31  error    Unsafe member access .genSalt on a type that cannot be resolved                @typescript-eslint/no-unsafe-member-access
+  36:11  error    Unsafe assignment of an error typed value                                      @typescript-eslint/no-unsafe-assignment
+  36:26  error    Unsafe call of a type that could not be resolved                               @typescript-eslint/no-unsafe-call
+  36:33  error    Unsafe member access .hash on a type that cannot be resolved                   @typescript-eslint/no-unsafe-member-access
+  36:52  error    Unsafe member access .password on an `any` value                               @typescript-eslint/no-unsafe-member-access
+  37:52  warning  Unsafe argument of type `any` assigned to a parameter of type `CreateUserDto`  @typescript-eslint/no-unsafe-argument
+  39:7   error    Unsafe assignment of an error typed value                                      @typescript-eslint/no-unsafe-assignment
+  41:13  error    'password' is assigned a value but never used                                  @typescript-eslint/no-unused-vars
+
+D:\solvit_cohort_2\appointmentg\src\auth\jwt.strategy.ts
+   9:5   error  Unsafe call of a type that could not be resolved                                     @typescript-eslint/no-unsafe-call
+  10:7   error  Unsafe assignment of an error typed value                                            @typescript-eslint/no-unsafe-assignment
+  10:23  error  Unsafe call of a type that could not be resolved                                     @typescript-eslint/no-unsafe-call
+  10:34  error  Unsafe member access .fromAuthHeaderAsBearerToken on a type that cannot be resolved  @typescript-eslint/no-unsafe-member-access
+  16:3   error  Async method 'validate' has no 'await' expression                                    @typescript-eslint/require-await
+  18:14  error  Unsafe assignment of an `any` value                                                  @typescript-eslint/no-unsafe-assignment
+  18:30  error  Unsafe member access .sub on an `any` value                                          @typescript-eslint/no-unsafe-member-access
+  18:35  error  Unsafe assignment of an `any` value                                                  @typescript-eslint/no-unsafe-assignment
+  18:50  error  Unsafe member access .email on an `any` value                                        @typescript-eslint/no-unsafe-member-access
+  18:57  error  Unsafe assignment of an `any` value                                                  @typescript-eslint/no-unsafe-assignment
+  18:71  error  Unsafe member access .role on an `any` value                                         @typescript-eslint/no-unsafe-member-access
+
+D:\solvit_cohort_2\appointmentg\src\common\filters\http-exception.filter.ts
+  34:7  error  Unsafe assignment of an `any` value  @typescript-eslint/no-unsafe-assignment
+
+D:\solvit_cohort_2\appointmentg\src\common\guards\roles.guard.ts
+  15:11  error    Unsafe assignment of an `any` value                                     @typescript-eslint/no-unsafe-assignment
+  17:35  warning  Unsafe argument of type `any` assigned to a parameter of type `string`  @typescript-eslint/no-unsafe-argument
+  17:40  error    Unsafe member access .role on an `any` value                            @typescript-eslint/no-unsafe-member-access
+
+D:\solvit_cohort_2\appointmentg\src\main.ts
+  29:1  warning  Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator  @typescript-eslint/no-floating-promises
+
+D:\solvit_cohort_2\appointmentg\src\providers\providers.controller.ts
+  42:32  warning  Unsafe argument of type `any` assigned to a parameter of type `Partial<Provider>`  @typescript-eslint/no-unsafe-argument
+
+D:\solvit_cohort_2\appointmentg\src\providers\providers.service.ts
+  12:32  warning  Unsafe argument of type `any` assigned to a parameter of type `DeepPartial<Provider>[]`            @typescript-eslint/no-unsafe-argument
+  27:32  warning  Unsafe argument of type `any` assigned to a parameter of type `_QueryDeepPartialEntity<Provider>`  @typescript-eslint/no-unsafe-argument
+
+D:\solvit_cohort_2\appointmentg\src\users\users.controller.ts
+  36:41  warning  Unsafe argument of type `any` assigned to a parameter of type `Partial<User>`  @typescript-eslint/no-unsafe-argument
+
+Γ£û 64 problems (53 errors, 11 warnings)
+
